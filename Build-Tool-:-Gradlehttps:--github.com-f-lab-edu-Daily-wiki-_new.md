@@ -10,6 +10,7 @@
 
 
 Maven, Gradle을 외부 라이브러리를 참조하여 다운로드하고 업데이트하는 기능을 중점적으로 비교하였다.
+<br>
 
 # 2. Maven vs Gradle
 
@@ -65,8 +66,9 @@ Gradle과 Maven의 속도 차이는 Gradle 공식 문서에서 다양한 경우�
 - Gradle Daemon
 
 Gradle Daemon이란 Gradle 프로젝트가 빌드될 때 수행되는 프로세스로 Gradle 생명 주기 작업들을 수행한다.
+<br>
 
-### Gradle Life Cycle
+**Gradle Life Cycle**
 
 Gradle 빌드 단계는 세가지 단계로 이뤄진다.
 
@@ -100,6 +102,7 @@ Gradle 빌드 단계는 세가지 단계로 이뤄진다.
 메모리 상에 빌드 결과물을 보관함으로써 한번 빌드된 프로젝트는 보관된 빌드 결과물을 사용하게 된다.
 
 프로젝트들 중 실행되어야할 프로젝트를 파악하는 초기화 단계일 때 **Gradle Daemon**을 통해 빌드 시간을 단축시키고 빌드 캐시를 활용할 수 있게 한다.
+<br>
 
 # 3. 결론
  ⇒ Maven 프로젝트가 Gradle 프로젝트보다 점유율이 훨씬 높은데 이유는 Maven이 Gradle보다 이전에 만들어져서 그렇다.
