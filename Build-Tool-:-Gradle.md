@@ -42,6 +42,7 @@ Groovy 언어란 JVM에서 실행되는 Java의 문법 체계를 기반으로 �
 Gradle은 의존성 주입 방식이기 때문에 프로젝트에 필요한 정보를 주입만 해주면 된다.
 
 ⇒ 멀티 프로젝트 환경에서도 Maven은 다른 모듈에 있는 설정 정보들을 가져오려면 상속 구조로 구조화시켜줘야하지만 Gradle은 주입만 해주면 되는 방식으로 가져올 수 있다.
+<br>
 
 2. Gradle이 Maven보다 속도가 빠르다.
 
@@ -67,7 +68,7 @@ Gradle과 Maven의 속도 차이는 Gradle 공식 문서에서 다양한 경우�
 ![4](https://user-images.githubusercontent.com/87467958/234294904-f8fed936-0d2f-4b22-98c6-16ea76e762dc.png)<br>
 (https://docs.gradle.com/enterprise/tutorials/caching/)
     
-- Gradle Daemon
+- **Gradle Daemon**
 
 Gradle Daemon이란 Gradle 프로젝트가 빌드될 때 수행되는 프로세스로 Gradle 생명 주기 작업들을 수행한다.
 <br>
