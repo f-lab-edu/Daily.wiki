@@ -25,20 +25,20 @@ Build Tool의 기능 중 외부 라이브러리들을 얼마나 편리하게 사
     
 
 ![1](https://user-images.githubusercontent.com/87467958/234294305-beacae12-707d-4989-8433-84ba4756ed18.png)<br>
-maven
+Maven
 
 Maven은 XML을 사용하여 태그를 활용한 정형화된 상속 구조로 이뤄져있다.
 
 그렇기 때문에 추가할 라이브러리나 추가 정보들이 있으면 구조에 맞춰서 삽입해줘야한다.
 
 ![2](https://user-images.githubusercontent.com/87467958/234294371-d713d0f7-7f78-414b-b53a-b38375f9a414.png)<br>
-gradle
+Gradle
 
 Gradle 스크립트는 Groovy 언어로 이루어졌다.
 
 Groovy 언어란 JVM에서 실행되는 Java의 문법 체계를 기반으로 만들어진 언어이기 때문에 자바 개발자는 어렵지 않게 사용할 수 있다.
 
-gradle은 의존성 주입 방식이기 때문에 프로젝트에 필요한 정보를 주입만 해주면 된다.
+Gradle은 의존성 주입 방식이기 때문에 프로젝트에 필요한 정보를 주입만 해주면 된다.
 
 ⇒ 멀티 프로젝트 환경에서도 Maven은 다른 모듈에 있는 설정 정보들을 가져오려면 상속 구조로 구조화시켜줘야하지만 Gradle은 주입만 해주면 되는 방식으로 가져올 수 있다.
 
@@ -58,9 +58,9 @@ Gradle과 Maven의 속도 차이는 Gradle 공식 문서에서 다양한 경우�
     
     Gradle의 Build Cache란 프로젝트를 빌드할 때 생성된 파일, 결과물들을 저장하는 저장소이다.
     
-    만약 빌드 과정에서 생성될 파일이 이미 다른 빌드를 통해 이미 생성되어 build cache에 있다면 새로 생성하지 않고 build cache를 재사용함으로써 빌드 시간을 단축시킨다.
+    만약 빌드 과정에서 생성될 파일이 이미 다른 빌드를 통해 이미 생성되어 Build Cache에 있다면 새로 생성하지 않고 build cache를 재사용함으로써 빌드 시간을 단축시킨다.
     
-    이때 확인할 때는 cache의 키 값을 사용하여 build cache의 존재 여부를 확인한다.
+    이때 확인할 때는 Cache의 키 값을 사용하여 Build Cache의 존재 여부를 확인한다.
     
 
 ![4](https://user-images.githubusercontent.com/87467958/234294904-f8fed936-0d2f-4b22-98c6-16ea76e762dc.png)<br>
@@ -77,7 +77,7 @@ Gradle 빌드 단계는 세가지 단계로 이뤄진다.
 
 **1. Initialization(초기화)**
     
-    gradle은 단일, 다중 프로젝트를 지원한다.
+    Gradle은 단일, 다중 프로젝트를 지원한다.
     
     프로젝트들 중 프로젝트가 갖고있는 settings.gradle 파일을 확인하여 현재 실행되어야할 프로젝트를 감지하여 파악하고 결정하는 단계이다.
     
