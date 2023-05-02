@@ -113,6 +113,7 @@ Gradle 빌드 단계는 세가지 단계로 이뤄진다.
 # 3. 결론
  ⇒ Maven 프로젝트가 Gradle 프로젝트보다 점유율이 훨씬 높은데 이유는 Maven이 Gradle보다 이전에 만들어져서 그렇다.
 Gradle이 Maven보다 속도도 빠르고 가독성이 좋으며 참고할 문서들도 많기 때문에 Gradle을 사용하는 것이 적합하다고 생각한다.
+<br>
 
 **출처**<br>
 [https://brownbears.tistory.com/27](https://brownbears.tistory.com/27)<br>
