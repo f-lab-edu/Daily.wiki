@@ -14,6 +14,7 @@ Build Tool의 기능 중 외부 라이브러리들을 얼마나 편리하게 사
 
 그래서 그 부분을 중점적으로 Maven, Gradle 비교하였고 Gradle을 선택한 이유는 다음과 같다.
 <br>
+<br>
 
 # 2. Gradle을 선택한 이유
 
@@ -70,7 +71,8 @@ Gradle과 Maven의 속도 차이는 Gradle 공식 문서에서 다양한 경우�
 
 Gradle Daemon이란 Gradle 프로젝트가 빌드될 때 수행되는 프로세스로 Gradle 생명 주기 작업들을 수행한다.
 <br>
-
+<br>
+<br>
 **Gradle Life Cycle**
 
 Gradle 빌드 단계는 세가지 단계로 이뤄진다.
@@ -106,7 +108,8 @@ Gradle 빌드 단계는 세가지 단계로 이뤄진다.
 
 프로젝트들 중 실행되어야할 프로젝트를 파악하는 초기화 단계일 때 **Gradle Daemon**을 통해 빌드 시간을 단축시키고 빌드 캐시를 활용할 수 있게 한다.
 <br>
-
+<br>
+<br>
 # 3. 결론
  ⇒ Maven 프로젝트가 Gradle 프로젝트보다 점유율이 훨씬 높은데 이유는 Maven이 Gradle보다 이전에 만들어져서 그렇다.
 Gradle이 Maven보다 속도도 빠르고 가독성이 좋으며 참고할 문서들도 많기 때문에 Gradle을 사용하는 것이 적합하다고 생각한다.
