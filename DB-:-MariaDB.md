@@ -1,7 +1,7 @@
 <html>
 <body>
 <!--StartFragment--><h1>Maria DB 선택</h1>
-<h2>Daily 취미 소모임 사이트</h2>
+<h2>Daily 프로젝트 DB에 대한 생각</h2>
 <ul>
 <li>다뤄야할 데이터 양이 예상된다.</li>
 <li>테이블의 갯수가 많지 않고 여러 테이블을 결합하여 다룰 일이 없다.</li>
