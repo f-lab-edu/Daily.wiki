@@ -12,7 +12,7 @@ MariaDB는 MySQL에서 파생된 DBMS이고 차이점은 MySQL의 유료 버전�
 
 <h3> DBMS(Database Management System)란? </h3>
 데이터베이스에 접근할 수 있게 하는 시스템을 말한다.
-SQL로 작성된 쿼리를 통해 데이터를 관리할 수 있다.
+SQL로 작성된 쿼리를 통해 데이터를 관리할 수 있다.<br>
 *SQL(Structured Query Language)은 데이터베이스에 접근하기위해 사용되는 언어이다.
 <br> 
 <hr>
