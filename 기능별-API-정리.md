@@ -1,10 +1,10 @@
-# 회원
+# ✔️ 회원
 ## 1. 회원 등록 API 
 https://github.com/f-lab-edu/Daily/issues/24#issuecomment-1560878701
 
 <br>
 
-# 소모임
+# ✔️ 소모임
 ## 1. 소모임 등록 API
  https://github.com/f-lab-edu/Daily/issues/25#issuecomment-1560654770
 ## 2. 소모임 단건 조회 API
@@ -14,6 +14,6 @@ https://github.com/f-lab-edu/Daily/issues/36#issuecomment-1605301266
 
 <br>
 
-# 카테고리
+# ✔️ 카테고리
 ## 1. 카테고리 등록 API
 https://github.com/f-lab-edu/Daily/issues/32#issuecomment-1596903266
