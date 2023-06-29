@@ -25,7 +25,7 @@ Java 어플리케이션 데이터만 다루면 jar 파일로 패키징해도 되
 ## Spring Boot 3.0.6
 왜 Spring Boot 3.0.6을 사용하는 것이 좋을까?
 
-### [Check List]
+## Check List
 **1. 지원 여부**
 <br>
 Spring Boot 버전들중 지원 여부를 확인하였다.
