@@ -1,5 +1,4 @@
-# JWT
-## JWT란?
+# JWT란?
 
 클라이언트와 서버간에 데이터를 주고받을 때 사용자의 인가 과정에서 인증에 필요한 정보를 암호화하여 전송되는 표준 Json 양식의 Token이다.
 
@@ -7,7 +6,7 @@ Tocken이란? 토큰이란 안전하게 확인할 수 있는 정보가 포함된
 
 <br>
 
-## JWT의 구조
+# JWT의 구조
 
 JWT는 . 을 구분자로 사용한 문자열의 조합이며 세 영역으로 나뉜다.
 
@@ -31,7 +30,7 @@ https://supertokens.com/blog/what-is-jwt#
     
 <br>
 
-## JWT의 동작 원리(***Access Token만 사용 기준)**
+# JWT의 동작 원리(***Access Token만 사용 기준)**
 
 ![2](https://github.com/f-lab-edu/Daily/assets/87467958/d3f03efe-506e-455b-809e-cbcfb9c5d660)
 https://velog.io/@hahan/JWT%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80
@@ -50,7 +49,7 @@ https://velog.io/@hahan/JWT%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80
 
 <br>    
 
-## JWT가 사용되는 이유
+# JWT가 사용되는 이유
 
 - JSON 양식이기 때문에 가독성이 좋고 간단함.
 - 잘못된 데이터가 전달되었을 때 검증이 가능함.
@@ -59,7 +58,7 @@ https://velog.io/@hahan/JWT%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80
     
 <br> 
 
-## Session vs JWT
+# Session vs JWT
 
 | Session | JWT |
 | --- | --- |
@@ -69,13 +68,13 @@ https://velog.io/@hahan/JWT%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80
 
 <br>
 
-## ****Access Token / Refresh Token****
+# ****Access Token / Refresh Token****
 
 JWT는 JWT에 표기된 알고리즘 기반으로 데이터가 암호화되어 전달되는 것이기 때문에 데이터를 암호화하여도 복호화가 가능하다. → 그렇기 때문에 담긴 데이터가 노출될 수 있는 것은 세션과 마찬가지이다.
 
 이러한 문제을 방지하기 위해 데이터를 그대로 사용하는 것이 아닌 이중으로 나누어 인증하는 방식을 사용한다.
 
-### Access Token 방식
+## Access Token 방식
 
 Access Token은 세션과 같이 서버에서 관리되는 것이 아니기 때문에 데이터가 노출될 시 삭제하는 등의 방법을 취할 수 없다.
 
@@ -83,7 +82,7 @@ Access Token은 세션과 같이 서버에서 관리되는 것이 아니기 때�
 
 → 예를 들면 로그아웃이 자주되어 로그인을 계속 해줘야한다.
 
-### Refresh Token 방식
+## Refresh Token 방식
 
 Access Token만 사용하는 방식에 대한 문제점을 보완하기 위해 추가로 사용되는 JWT이다.
 
@@ -106,7 +105,7 @@ https://inpa.tistory.com/entry/WEB-%F0%9F%93%9A-Access-Token-Refresh-Token-%EC%9
   
 <br>  
 
-## 결론
+# 결론
 
 JWT로 로그인을 구현 시 Access Token과 Refresh Token을 사용한 방식을 적용해 보려고 한다.
 
