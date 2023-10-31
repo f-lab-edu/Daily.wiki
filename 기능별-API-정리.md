@@ -7,7 +7,7 @@ https://github.com/f-lab-edu/Daily/issues/24#issuecomment-1560878701
 # ✔️ 소모임
 ## 1. 소모임 등록 API
 https://github.com/f-lab-edu/Daily/issues/25#issuecomment-1560654770
-## 2. 소모임 단건 조회 API
+## 2. 소모임 단건 조회 API 
 https://github.com/f-lab-edu/Daily/issues/35#issuecomment-1602356439
 ## 3. 소모임 전체 목록 조회 API
 https://github.com/f-lab-edu/Daily/issues/36#issuecomment-1605301266
