@@ -1,6 +1,8 @@
 # ✔️ 회원
 ## 1. 회원 등록 API 
 https://github.com/f-lab-edu/Daily/issues/24#issuecomment-1560878701
+## 2. 회원정보수정 API
+https://github.com/f-lab-edu/Daily/issues/62#issuecomment-1800811912
 
 <br>
 
